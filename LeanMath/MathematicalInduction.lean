@@ -1,3 +1,5 @@
+module
+
 import Mathlib.Data.Nat.Basic
 
 namespace LeanMath.MathematicalInduction
@@ -16,6 +18,6 @@ theorem add_one_by_induction : ∀ n : Nat, n + 1 = Nat.succ n := by
   | zero =>
       rfl
   | succ n ih =>
-      simpa [Nat.succ_eq_add_one, Nat.add_assoc] using congrArg Nat.succ ih
+      simp [Nat.succ_eq_add_one, Nat.add_assoc]
 
 end LeanMath.MathematicalInduction

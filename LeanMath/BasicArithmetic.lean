@@ -1,3 +1,5 @@
+module
+
 import Mathlib.Data.Nat.Basic
 
 namespace LeanMath.BasicArithmetic
